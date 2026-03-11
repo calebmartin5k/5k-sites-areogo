@@ -1,0 +1,63 @@
+{
+  "baseUrl": "https://www.aerogo.com",
+  "scrapedAt": "2026-03-07T03:55:08.691Z",
+  "totalPages": 6,
+  "successful": 6,
+  "failed": 0,
+  "pages": [
+    {
+      "url": "https://www.aerogo.com/weight/500-5000-lbs/",
+      "timestamp": "2026-03-07T03:52:53.503Z",
+      "viewport": {
+        "width": 1440,
+        "height": 1080
+      },
+      "success": true
+    },
+    {
+      "url": "https://www.aerogo.com/applications/aircraft/",
+      "timestamp": "2026-03-07T03:53:22.066Z",
+      "viewport": {
+        "width": 1440,
+        "height": 1080
+      },
+      "success": true
+    },
+    {
+      "url": "https://www.aerogo.com/products/",
+      "timestamp": "2026-03-07T03:53:45.963Z",
+      "viewport": {
+        "width": 1440,
+        "height": 1080
+      },
+      "success": true
+    },
+    {
+      "url": "https://www.aerogo.com/about/about-aerogo/",
+      "timestamp": "2026-03-07T03:54:08.422Z",
+      "viewport": {
+        "width": 1440,
+        "height": 1080
+      },
+      "success": true
+    },
+    {
+      "url": "https://www.aerogo.com/industries/aircraft-manufacturing/",
+      "timestamp": "2026-03-07T03:54:41.422Z",
+      "viewport": {
+        "width": 1440,
+        "height": 1080
+      },
+      "success": true
+    },
+    {
+      "url": "https://www.aerogo.com/contact/",
+      "timestamp": "2026-03-07T03:55:08.472Z",
+      "viewport": {
+        "width": 1440,
+        "height": 1080
+      },
+      "success": true
+    }
+  ]
+}

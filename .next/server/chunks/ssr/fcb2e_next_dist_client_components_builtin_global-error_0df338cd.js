@@ -1,0 +1,3 @@
+module.exports=[68190,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(77560);a.n(d("[project]/aerogo/node_modules/next/dist/client/components/builtin/global-error.js <module evaluation>"))},54571,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(77560);a.n(d("[project]/aerogo/node_modules/next/dist/client/components/builtin/global-error.js"))},99732,a=>{"use strict";a.i(68190);var b=a.i(54571);a.n(b)}];
+
+//# sourceMappingURL=fcb2e_next_dist_client_components_builtin_global-error_0df338cd.js.map

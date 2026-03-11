@@ -1,0 +1,11 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/about-aerogo/page": "app/about-aerogo/page.js",
+  "/aircraft/page": "app/aircraft/page.js",
+  "/analyzer/page": "app/analyzer/page.js",
+  "/contact/page": "app/contact/page.js",
+  "/page": "app/page.js",
+  "/products/page": "app/products/page.js",
+  "/quote-orchestrator/page": "app/quote-orchestrator/page.js"
+}
